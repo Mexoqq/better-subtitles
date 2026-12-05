@@ -33,7 +33,7 @@ public class SubtitleScreen extends Screen {
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float delta) {
         super.render(g, mouseX, mouseY, delta);
-        g.drawCenteredString(this.font, this.title, this.width / 2, this.height / 2 - 60, 0xFFFFFF);
-        g.drawCenteredString(this.font, "Click the middle button to toggle none / vanilla", this.width / 2, this.height / 2 - 6 + 66, 0xA0A0A0);
+        g.drawCenteredString(this.font, this.title, this.width / 2, this.height / 2 - 60, 0xFFFFFFFF);
+        g.drawCenteredString(this.font, "Click the middle button to toggle none / vanilla", this.width / 2, this.height / 2 - 6 + 66, 0xFFA0A0A0);
     }
 }
